@@ -94,4 +94,5 @@ This project focuses on analyzing financial transactions to identify fraudulent 
 
 *Jayalakshmi C R*
 
-M.A. Economics | Data Analytics
+Data Analyst
+
